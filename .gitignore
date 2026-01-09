@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+ENV/
+
+# Environment
+.env
+
+# SQLite Database
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files
+*.pdf
+*.rar
+*.zip
+
+# Uploads
+uploads/
+
+# Backup files
+*ydk*
+*backup*
+anayedek/
+md/
+
+# Batch files (optional - for local use)
+*.bat
